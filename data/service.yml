@@ -4,7 +4,7 @@
 enable: true
 title: "From the Demo to Your Operation"
 subtitle: >
-          The rail yard demo runs on the same engine we use for client work.
+          The rail yard demo is built the same way as our client work.
           Here's what it becomes with your data.
 demoLinkText: "Try the demo yourself"
 services:
@@ -22,16 +22,16 @@ services:
               Switching moves, signal aspects, and route familiarization that crews
               can practice in a browser, without tying up real equipment.
 
-  - name: "Live Yard Control"
+  - name: "Renders & Video"
     icon: "console"
-    demo: "A Yard Control console tracking every train in the yard."
+    demo: "Every view in the demo is a live 3D scene, not a fixed animation."
     yours: >
-              Your GPS, AEI, or dispatch feeds connected, so the 3D yard shows
-              where equipment really is, right now.
+              Fly-throughs, before-and-after views, and short clips of your project
+              for public meetings, board presentations, and proposals.
 
   - name: "Transit & Airports"
     icon: "airport"
     demo: "One rail yard, running live in your browser."
     yours: >
-              The same engine for light rail corridors, transit depots, and airfields:
+              The same approach for light rail corridors, transit depots, and airfields:
               routes, gates, and service vehicle flows.

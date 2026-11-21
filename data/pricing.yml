@@ -3,10 +3,10 @@ enable: true
 title: "Bring Your Complex Transit Infrastructure Into the 3D World"
 subtitle: >
           We transform your physical corridors, track profiles, and airfield layouts into 
-          interactive 3D environments built from your own data.
+          3D renders, videos, and interactive models built from your own data.
           
           • Train rail crews and equipment operators safely without real-world liability
-          • Monitor live vehicle locations and yard terminal flows on a single 3D screen
+          • Stills and short videos for public meetings, board presentations, and proposals
           • Replace static maps with exact, localized 3D digital replicas built to your data
 buttonTarget: "contact"
 # The three-step process strip (layouts/partials/pricing.html).

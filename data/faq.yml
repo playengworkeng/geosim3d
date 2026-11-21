@@ -3,7 +3,7 @@ title: "Frequently Asked Questions"
 faq:
   - question: "Can you build something like the demo for our yard?"
     answer: >
-            Yes, that's the point of it. The demo runs on the same engine we use for
+            Yes, that's the point of it. The demo is built the same way as our
             client work; yours is built from your own layout, switches, and equipment,
             with the moves and views your team actually needs.
   - question: "Do you work with consultants and contractors?"
@@ -30,7 +30,8 @@ faq:
             sign an NDA.
   - question: "How long does it take to build a custom 3D digital replica?"
     answer: >
-            It depends on the size and complexity of the site. A single yard, depot, or
+            It depends on the size and complexity of the site, and on the data available.
+            Stills and short videos can often be turned around in days. A single yard, depot, or
             terminal area typically takes a few weeks; a full corridor or regional
             network takes longer. We give you a timeline once we've seen your data.
   - question: "Can we connect live data or tracking systems to our 3D model?"
