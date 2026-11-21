@@ -27,7 +27,7 @@ services:
     demo: "Every view in the demo is a live 3D scene, not a fixed animation."
     yours: >
               Fly-throughs, before-and-after views, and short clips of your project
-              for public meetings, board presentations, and proposals.
+              for public involvement, board presentations, and proposals.
 
   - name: "Transit & Airports"
     icon: "airport"

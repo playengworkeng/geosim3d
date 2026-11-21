@@ -2,7 +2,7 @@
 title: "About Us"
 date: 2022-01-08T10:41:03+06:00
 subTitle: >
-      GeoSim3D is a 3D visualization shop for rail, transit, and airport projects. We turn
+      GeoSim3D is a design visualization firm for rail, transit, and airport projects. We turn
       track plans, CAD, and site data into renders, videos, and interactive models that help
       teams win approvals, train crews, and plan work. We do the data and 3D work and hand
       you the finished result.
