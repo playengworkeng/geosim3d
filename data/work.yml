@@ -20,6 +20,15 @@ featured:
   note: "No sign-up · runs in your browser · desktop recommended"
 
 items:
+  - title: "Shared Corridor Operations"
+    description: >
+            Commuter and freight rail sharing a Denver corridor. The commuter train
+            dwells at the platform while freight passes on the main line, then holds
+            at the switch until the freight is clear before joining it.
+    video: "videos/shared-corridor.mp4"
+    poster: "images/work/shared-corridor-poster.jpg"
+    alt: "Four-car commuter train stopped at a platform while a freight train passes behind on the main line"
+
   - title: "Light Rail Corridor"
     description: >
             A commuter and light rail line built from real map data, with trains
