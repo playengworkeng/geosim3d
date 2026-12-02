@@ -1,5 +1,5 @@
 // "Our Work" section (layouts/partials/work.html): the live demo as the
-// featured card, then a 2x2 grid of project tiles (images or looping video).
+// featured card, then a row of project tiles (images or looping video).
 
 .work {
   position: relative;
@@ -101,7 +101,7 @@
 
 .work-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);   // 4 tiles as 2x2
+  grid-template-columns: repeat(3, 1fr);
   gap: 28px;
 
   @include tablet {

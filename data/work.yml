@@ -29,14 +29,6 @@ items:
     poster: "images/work/shared-corridor-poster.jpg"
     alt: "Four-car commuter train stopped at a platform while a freight train passes behind on the main line"
 
-  - title: "Light Rail Corridor"
-    description: >
-            A commuter and light rail line built from real map data, with trains
-            running through it from day into night.
-    video: "videos/light-rail-corridor.mp4"
-    poster: "images/work/light-rail-poster.jpg"
-    alt: "Light rail train running along a corridor at dusk"
-
   - title: "Transit Line Simulation"
     description: >
             Trains moving on a modeled transit corridor, for route familiarization,
