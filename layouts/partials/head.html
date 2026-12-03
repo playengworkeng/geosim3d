@@ -3,7 +3,7 @@
      <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     {{- $tagline := "Interactive 3D Rail and Transit Simulation" -}}
-    {{- $desc := "Interactive 3D simulations of rail yards, transit lines, and airports, built from your own track plans and survey data and running in a web browser. Try the live rail yard demo." -}}
+    {{- $desc := "Interactive 3D simulations of rail yards, transit lines, and airports, built from your own track plans and survey data and running in a web browser." -}}
     {{- $title := cond .IsHome (printf "GeoSim3D | %s" $tagline) (printf "%s | GeoSim3D" .Title) }}
     <title>{{ $title }}</title>
     <meta name="description" content="{{ $desc }}">

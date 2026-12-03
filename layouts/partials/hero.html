@@ -9,7 +9,7 @@
         <p>
           {{.subtitle}}
         </p>
-        {{ with .demoURL }}
+        {{ if .showDemoButton }}{{ with .demoURL }}
         <div class="hero-demo">
           <a href="{{ . }}" class="btn-demo" data-demo-location="hero" target="_blank" rel="noopener">
             <span class="btn-demo__icon" aria-hidden="true">
@@ -19,7 +19,7 @@
           </a>
           {{ with $.Site.Data.hero.demoNote }}<small class="hero-demo__note">{{ . }}</small>{{ end }}
         </div>
-        {{ end }}
+        {{ end }}{{ end }}
       </div>
     </div>
   </div>

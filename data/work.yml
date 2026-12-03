@@ -1,25 +1,21 @@
-# "Our Work" section (layouts/partials/work.html): replaces the old Gallery
-# ("Recent Projects") and Products (site-plan steps strip) sections.
-# The featured card is the live demo; the demo link is demoURL in hero.yml.
+# "Our Work" section (layouts/partials/work.html): a grid of project tiles.
 # Tiles take either an image or a video (mp4, muted autoplay loop, with poster).
+# demo: true makes the whole tile open the live demo (demoURL in hero.yml).
 enable: true
 title: "See It Running"
 subtitle: >
           Everything here is a working 3D environment, not a rendering.
-          Start with the live rail yard, then see what else we've built.
-featured:
-  kicker: "The product"
-  title: "A rail yard you can run, right in your browser"
-  description: >
-          Pick a train, order a switch move, and watch it take the crossover.
-          This is the kind of tool we build for your yard, corridor, or airfield,
-          from your own track plans and survey data.
-  image: "images/work/rail-ops.jpg"
-  alt: "3D rail yard with passenger trains, signal gantries and the city skyline behind"
-  buttonText: "Launch the Live Demo"
-  note: "No sign-up · runs in your browser · desktop recommended"
 
 items:
+  - title: "Rail Yard Operations"
+    description: >
+            Passenger trains, signals and crossovers in a working yard. Pick a train,
+            order a switch move, and watch it take the crossover.
+    image: "images/work/rail-ops.jpg"
+    alt: "3D rail yard with passenger trains, signal gantries and the city skyline behind"
+    demo: true
+    note: "Interactive · opens in your browser"
+
   - title: "Shared Corridor Operations"
     description: >
             Commuter and freight rail sharing a Denver corridor. The commuter train

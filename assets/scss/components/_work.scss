@@ -1,5 +1,5 @@
-// "Our Work" section (layouts/partials/work.html): the live demo as the
-// featured card, then a row of project tiles (images or looping video).
+// "Our Work" section (layouts/partials/work.html): project tiles (images or
+// looping video); the live demo is one of them (.work-item--live).
 
 .work {
   position: relative;
@@ -37,71 +37,9 @@
   top: -80px;
 }
 
-.work-featured {
-  display: grid;
-  grid-template-columns: 1.35fr 1fr;
-  align-items: center;
-  gap: 40px;
-  margin-bottom: 48px;
-  padding: 24px;
-  border-radius: 16px;
-  background: $bg-color;
-  border: 1px solid rgba($primary-color, 0.12);
-  scroll-margin-top: 90px;
-
-  @include tablet {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  &__media {
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 14px 34px rgba(14, 30, 60, 0.18);
-
-    img {
-      display: block;
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
-    }
-  }
-
-  &__body {
-    padding-right: 12px;
-
-    h3 {
-      margin: 6px 0 14px;
-      color: $text-color-dark;
-      font-size: 28px;
-      line-height: 1.3;
-    }
-
-    p {
-      margin-bottom: 22px;
-      font-size: 16px;
-    }
-  }
-}
-
-.work-kicker {
-  color: $primary-color;
-  font-family: $primary-font;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.work-featured .work-note {
-  margin: 12px 0 0;
-  font-size: 13px;
-  opacity: 0.75;
-}
-
 .work-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 28px;
 
   @include tablet {
@@ -143,4 +81,38 @@
       font-size: 15px;
     }
   }
+}
+
+// The live demo tile: the whole tile is the link, no button.
+.work-item--live {
+  scroll-margin-top: 90px;
+}
+
+.work-item__link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+
+  .work-item__media img {
+    transition: transform 0.3s ease;
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: inherit;
+
+    .work-item__media img {
+      transform: scale(1.03);
+    }
+
+    h4 {
+      color: $primary-color;
+    }
+  }
+}
+
+.work-item figcaption .work-item__note {
+  margin-top: 8px;
+  font-size: 13px;
+  opacity: 0.7;
 }

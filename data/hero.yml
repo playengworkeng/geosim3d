@@ -10,8 +10,10 @@ subtitle: >
 heroBGimg: "images/hero/geosim3d_background.png"
 heroVideo: "https://youtube.com"
 herosVideoDesc: "<span>See <strong>Our Live Simulations</strong> in 30 Seconds</span>"
-# "Try the live demo" button in the hero. Comment out demoURL to hide it.
+# Live demo link, used by the Our Work tile and Services links.
+# showDemoButton: true brings back the hero "Try the Live Demo" button.
 demoURL: "https://demo.geosim3d.com/"
+showDemoButton: false
 demoText: "Try the Live Demo"
 demoNote: "Interactive rail yard · runs in your browser · desktop recommended"
 ---
