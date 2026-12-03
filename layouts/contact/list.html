@@ -82,12 +82,16 @@
           </div>
 
           <div>
-            <label style="display: block; margin-bottom: 8px; font-weight: bold; color: #444;">Tell us about your project or facility</label>
-            <textarea name="message" rows="5" required style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-size: 1rem; resize: vertical;"></textarea>
+            <label style="display: block; margin-bottom: 8px; font-weight: bold; color: #444;">Tell us about your project or facility <span style="font-weight: normal; color: #888;">(optional)</span></label>
+            <textarea name="message" rows="4" style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-size: 1rem; resize: vertical;"></textarea>
           </div>
 
+          <!-- Web3Forms requires hCaptcha on this access key: without the widget every submit is rejected -->
+          <div class="h-captcha" data-captcha="true"></div>
+          <script src="https://web3forms.com/client/script.js" async defer></script>
+
           <button type="submit" style="background-color: #333; color: white; border: none; padding: 14px 20px; font-size: 1.1rem; font-weight: bold; border-radius: 4px; cursor: pointer; transition: background 0.2s;">
-            Submit Project Request
+            Send
           </button>
 
         </form>
