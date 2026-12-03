@@ -21,6 +21,7 @@
           </div>
           {{end}}
         </div>
+        {{ with .closing }}<p class="faq-closing" style="margin-top: 10px;">{{ . | markdownify }}</p>{{ end }}
       </div>
     </div>
   </div>
