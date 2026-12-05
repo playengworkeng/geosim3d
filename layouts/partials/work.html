@@ -21,7 +21,7 @@
         {{ if $live }}<a href="{{ $url }}" class="work-item__link" data-demo-location="work" target="_blank" rel="noopener">{{ end }}
         <div class="work-item__media">
           {{ if .video }}
-          <video src="{{ .video | absURL }}" poster="{{ .poster | absURL }}" muted loop playsinline autoplay preload="metadata" aria-label="{{ .alt }}"></video>
+          <video src="{{ .video | absURL }}" poster="{{ .poster | absURL }}" muted loop playsinline autoplay preload="auto" disablepictureinpicture aria-label="{{ .alt }}"></video>
           {{ else }}
           <img src="{{ .image | absURL }}" alt="{{ .alt }}" loading="lazy" decoding="async">
           {{ end }}

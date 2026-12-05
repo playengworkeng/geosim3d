@@ -373,3 +373,43 @@ document.addEventListener("click", function (e) {
     link_url: a.href,
   });
 });
+
+// Keep the muted background/tile videos playing on their own. Some browsers
+// (iOS Low Power Mode, Android Data Saver, Chrome Energy Saver) block or stop
+// autoplay; retry whenever a video comes into view, and again on the first
+// tap, scroll or key press anywhere on the page.
+(function () {
+  var vids = Array.prototype.slice.call(document.querySelectorAll("video[autoplay]"));
+  if (!vids.length) return;
+  function start(v) {
+    v.muted = true;
+    v.setAttribute("muted", "");
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+  }
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting && en.target.paused) start(en.target);
+      });
+    }, { threshold: 0.1 });
+    vids.forEach(function (v) { io.observe(v); });
+  } else {
+    vids.forEach(start);
+  }
+  function kick() {
+    vids.forEach(function (v) { if (v.paused) start(v); });
+    ["touchstart", "pointerdown", "scroll", "keydown"].forEach(function (t) {
+      window.removeEventListener(t, kick, { passive: true });
+    });
+  }
+  ["touchstart", "pointerdown", "scroll", "keydown"].forEach(function (t) {
+    window.addEventListener(t, kick, { passive: true });
+  });
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) vids.forEach(function (v) {
+      var r = v.getBoundingClientRect();
+      if (v.paused && r.bottom > 0 && r.top < innerHeight) start(v);
+    });
+  });
+})();
