@@ -1,0 +1,13 @@
+# "How We Work" strip under the hero (layouts/partials/howwork.html).
+enable: true
+title: "How We Work"
+intro: >
+          Describe what you need for your rail or transit project, and we'll build
+          the environment and the operation to match.
+steps:
+  - title: "You describe it"
+    text: "The location, the operation, and what it's for: a pitch, project, public engagement, or contract."
+  - title: "We build it"
+    text: "The real location, modeled from public map data and imagery, with the trains and moves built per customer project. No sensitive data needed."
+  - title: "You present it"
+    text: "High-fidelity stills, video, or an interactive scene, ready to show under your name or ours."

@@ -1,46 +1,64 @@
 enable: true
 title: "Frequently Asked Questions"
 faq:
-  - question: "Can you build something like the demo for our yard?"
+  - question: "Can you turn something around fast enough for my client?"
     answer: >
-            Yes, that's the point of it. The demo is built the same way as our
-            client work; yours is built from your own layout, switches, and equipment,
-            with the moves and views your team actually needs.
-  - question: "Do you work with consultants and contractors?"
+            Usually, yes. With zero data transfer required, there's no waiting on drawings
+            or data agreements; we start from public map data of the real location the day
+            you describe it. Stills are typically ready in days. A video or interactive scene
+            of a single yard, station, or corridor section, like our Denver shared corridor
+            example, takes about a week or more; larger areas take longer. Tell us your date
+            and we'll tell you what fits. Our examples show the range: the Transit Line is a
+            simpler scene turned around in days, and the Shared Corridor is a more detailed
+            one.
+  - question: "Can you show the operation, not just a fly-through?"
     answer: >
-            Yes. We can work behind the scenes for engineering firms and operators,
-            turning their project or client data into an interactive 3D model or video
-            they can present under their own name. We work from CAD, track plans, GIS,
-            or aerial imagery, and deliver a browser link, video, or stills.
-  - question: "Do I need special computers or VR headsets to use this?"
+            Yes, that's the point. Trains follow the modeled track, take the switches, dwell
+            at platforms, hold for conflicting moves, and meet and pass, the way the
+            operation actually runs. If you have a timetable or a sequence of moves, we build
+            the scene to match it.
+  - question: "What operations can you show?"
     answer: >
-            No. Like the demo, everything we build runs in a standard web browser on an
-            ordinary laptop or desktop, with no extra software to install. Lighter
-            versions can also run on tablets and phones.
-  - question: "What files or data do I need to provide to get started?"
+            Commuter, freight, light rail, and transit service on real corridors; shared
+            track; yard switching and terminal moves; platform dwells, meets, and crossovers;
+            signal aspects; and airfield ground vehicle flows. If it moves on a track or a
+            path at a real location, we can usually show it.
+  - question: "Can we show more than one operation or alternative?"
     answer: >
-            Whatever you already have. Track plans, CAD drawings, airport layout plans,
-            survey or lidar data, GIS layers, and aerial imagery all work, and a site
-            location is enough to start from public map data. We take care of the data
-            preparation and conversion.
-  - question: "Is our data kept private?"
+            Yes. One scene, many operations. Once the location is built, we can run different
+            service patterns, alternatives, construction phases, or before-and-after moves in
+            the same environment, which makes each additional scenario much faster than the
+            first.
+  - question: "Is this a real simulation or just an animation?"
     answer: >
-            Yes. Your drawings and layouts are used only for your project. They're never
-            shown publicly or in our demos without your permission, and we're happy to
-            sign an NDA.
-  - question: "How long does it take to build a custom 3D digital replica?"
+            It's an operations simulation with real physical effects: trains accelerate,
+            brake, start and stop, and take switches the way the equipment would. It isn't
+            deep engineering analysis (structural, CFD, mechanical, or electrical), and it
+            doesn't replace that work. It shows how the operation plays out, and can help
+            inform the in-depth simulations on your project.
+  - question: "Do I need to send you drawings or data?"
     answer: >
-            It depends on the size and complexity of the site, and on the data available.
-            Stills and short videos can often be turned around in days. A single yard, depot, or
-            terminal area typically takes a few weeks; a full corridor or regional
-            network takes longer. We give you a timeline once we've seen your data.
-  - question: "Can we connect live data or tracking systems to our 3D model?"
+            No. There is zero data transfer required: we model the real location from public map
+            data and imagery, and every visualization asset is sourced or crafted by us, with
+            animations built per customer project. If you want us to match a specific design,
+            your track plans or design files help, and they stay private.
+  - question: "Do I need to provide 3D models or assets?"
     answer: >
-            Yes. The trains in the demo are simulated, but in your model we can connect
-            existing GPS, AEI, sensor, or dispatch feeds so vehicles and equipment move
-            in 3D as they do on the ground.
-  - question: "How are updates handled if our physical facility changes?"
+            No. Some assets, like vehicles and buildings, we can source quickly; where higher
+            fidelity matters, we build our own. Either way it's all included in the project
+            scope, so you never have to bring your own models or assets.
+  - question: "Can I present it under my own name?"
     answer: >
-            We don't build your model and walk away. As your layout, routes, or equipment
-            change, we update your 3D environment to match.
-closing: "Have a yard, line, or airfield in mind? [Get in touch](/contact/)."
+            Yes. We can work behind the scenes for consultants and engineering firms, who
+            present the work to their clients as part of their own pitch, project, or contract.
+  - question: "Are the examples on this site real projects?"
+    answer: >
+            They're independent examples of real locations, modeled from public map data and
+            imagery. They weren't commissioned by, and aren't affiliated with, the agencies or
+            railroads shown, and railroad logos are left off for the same reason. No client or
+            sensitive data appears anywhere on this site.
+  - question: "What if my client changes the plan?"
+    answer: >
+            Plans change, and we expect them to. We update the environment and the operation
+            to match, so your visuals keep up with the project.
+closing: "Have a project, engagement, or plan in mind? [Get in touch](/contact/)."

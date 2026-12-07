@@ -2,10 +2,10 @@
 title: "About Us"
 date: 2022-01-08T10:41:03+06:00
 subTitle: >
-      GeoSim3D is a design visualization firm for rail, transit, and airport projects. We turn
-      track plans, CAD, and site data into renders, videos, and interactive models that help
-      teams win approvals, train crews, and plan work. We do the data and 3D work and hand
-      you the finished result.
+      GeoSim3D builds high-fidelity 3D visualizations for rail, transit, and airport projects,
+      on demand and from the ground up. Every scene is a real location, modeled from public
+      map data and imagery, with no sensitive data used. We do the modeling and the animation
+      and hand you the finished result: stills, video, or an interactive scene.
 sliderImage:
   - image: "images/stor/stor-01.png"
   - image: "images/stor/stor-02.png"
@@ -20,4 +20,6 @@ We bring that experience to rail, transit, and airport projects: visuals that le
 
 ## How We Work
 
-We start from the data you already have (track plans, CAD drawings, survey and lidar data, aerial imagery) and turn it into what the project needs: stills and video for a public meeting or proposal, or an interactive model, like a rail yard you can switch trains in, a corridor you can ride, or an airfield you can plan around. Everything is built with real care for how it looks.
+You describe what you need for your project, engagement, or plan, and we build the environment and the operation to match. Every scene is modeled on a real location from public map data and imagery, so no client drawings or sensitive data are needed. If you have track plans or design files you'd like us to use, they help, and they stay private.
+
+What you get is whatever the project needs: stills and video for a public meeting, pitch, or proposal, or an interactive scene, like a rail yard you can switch trains in, a corridor you can ride, or an airfield you can plan around. Everything is built with real care for how it looks.

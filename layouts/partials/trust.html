@@ -1,0 +1,21 @@
+{{/* Why work with us. Data: data/trust.yml. */}}
+{{ with .Site.Data.trust }}
+{{ if .enable }}
+<section class="trust" id="why">
+  <div class="container">
+    <div class="section-title">
+      <h2>{{ .title }}</h2>
+      {{ with .intro }}<p>{{ . }}</p>{{ end }}
+    </div>
+    <div class="trust-grid">
+      {{ range .points }}
+      <div class="trust-point">
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+{{ end }}

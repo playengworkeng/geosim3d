@@ -1,0 +1,13 @@
+# "Why work with us" strip between examples and services (layouts/partials/trust.html).
+enable: true
+title: "Why Work With Us"
+intro: "We know how to deliver, on schedule and on cost."
+points:
+  - title: "15+ years in 3D"
+    text: "3D graphics, 3D modeling, 3D programming, and UI/UX mockups across technical industries, including consulting and two commercially deployed applications."
+  - title: "Your schedule and budget"
+    text: "A clear timeline and cost up front, and you see the work before your client does."
+  - title: "Accuracy that holds up"
+    text: "Real locations, real track geometry, and operations that move the way the equipment does."
+  - title: "Discreet by default"
+    text: "Zero data transfer required, an NDA on request, and your name on the work."

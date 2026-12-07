@@ -1,13 +1,19 @@
 # "Our Work" section (layouts/partials/work.html): a grid of project tiles.
 # Tiles take either an image or a video (mp4, muted autoplay loop, with poster).
+# tags: short industry labels shown above the tile title.
 # demo: true makes the whole tile open the live demo (demoURL in hero.yml).
 enable: true
-title: "See It Running"
+title: "View Our Examples"
+# Link under the intro to the live demo (demoURL in hero.yml).
+demoLinkText: "Try the interactive demo"
 subtitle: >
-          Everything here is a working 3D environment, not a rendering.
+          Every example is a real location, modeled from public map data with no sensitive
+          data used. Independent, and not affiliated with the agencies or railroads shown.
+          Our work has drawn interest from professionals across transit, rail, and engineering.
 
 items:
   - title: "Rail Yard Operations"
+    tags: ["Simulation", "Public engagement"]
     description: >
             Passenger trains, signals and crossovers in a working yard. Pick a train,
             order a switch move, and watch it take the crossover.
@@ -17,25 +23,30 @@ items:
     note: "Interactive · opens in your browser"
 
   - title: "Shared Corridor Operations"
+    tags: ["Terminal & yard"]
     description: >
             Commuter and freight rail sharing a Denver corridor. The commuter train
             dwells at the platform while freight passes on the main line, then holds
             at the switch until the freight is clear before joining it.
+    note: "Higher fidelity · detailed scene and operation, about a week or more"
     video: "videos/shared-corridor.mp4"
     poster: "images/work/shared-corridor-poster.jpg"
     alt: "Four-car commuter train stopped at a platform while a freight train passes behind on the main line"
 
   - title: "Transit Line Simulation"
+    tags: ["Existing & alternatives"]
     description: >
-            Trains moving on a modeled transit corridor, for route familiarization,
-            run-throughs, and operator training.
+            A transit line modeled with trains running it today, the base for showing
+            proposed alternatives alongside existing conditions.
+    note: "Fast turnaround · simpler scene and operation, ready in days"
     video: "videos/rail-yard.mp4"
     poster: "images/work/rail-yard-poster.jpg"
     alt: "Light rail vehicle moving along a modeled transit line"
 
   - title: "Denver International Airport"
+    tags: ["Pursuits"]
     description: >
-            The terminal and airfield in 3D, as a base for ground traffic, gate,
-            and service vehicle planning.
+            The terminal and airfield in 3D, a base for proposal and pursuit visuals:
+            ground traffic, gates, and service vehicle flows. In progress.
     image: "images/work/denver-airport.jpg"
     alt: "3D model of Denver International Airport's terminal and surrounding airfield"

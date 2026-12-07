@@ -1,0 +1,22 @@
+{{/* How We Work strip under the hero. Data: data/howwork.yml. */}}
+{{ with .Site.Data.howwork }}
+{{ if .enable }}
+<section class="howwork" id="how">
+  <div class="container">
+    <div class="section-title">
+      <h2>{{ .title }}</h2>
+      {{ with .intro }}<p>{{ . }}</p>{{ end }}
+    </div>
+    <ol class="howwork-steps">
+      {{ range $i, $s := .steps }}
+      <li class="howwork-step">
+        <span class="howwork-step__num">{{ add $i 1 }}</span>
+        <h3>{{ $s.title }}</h3>
+        <p>{{ $s.text }}</p>
+      </li>
+      {{ end }}
+    </ol>
+  </div>
+</section>
+{{ end }}
+{{ end }}

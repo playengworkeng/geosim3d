@@ -1,37 +1,37 @@
-# Services (layouts/partials/service.html): each card starts from something
-# the live demo already does, then says what it becomes with a client's data.
-# icon: one of switch | training | console | airport (inline SVGs in the partial).
+# Services (layouts/partials/service.html): what we deliver. Each card has a
+# "you get" row (demo) and a "format" row (yours); the row labels are
+# demoLabel / yoursLabel below.
+# icon: one of stills | video | switch | training | console | airport (inline SVGs in the partial).
 enable: true
-title: "From the Demo to Your Operation"
+title: "What We Deliver"
 subtitle: >
-          The rail yard demo is built the same way as our client work.
-          Here's what it becomes with your data.
-demoLinkText: "Try the demo yourself"
+          Built on demand for your project, engagement, or plan. One scene, many operations:
+          once your location is built, we can run alternatives, phases, and before-and-after
+          moves in it.
+demoLabel: "You get"
+yoursLabel: "Format"
+note: >
+          No client drawings needed and no sensitive customer data. Some assets we source
+          quickly; for higher fidelity we build our own. Either way it's all included in the
+          project scope, so you never have to bring your own models or assets.
+demoLinkText: "Try the interactive demo"
 services:
-  - name: "Your Yard, in 3D"
+  - name: "Stills"
+    icon: "stills"
+    demo: "Rendered views of the location and the operation, from the angles you choose."
+    yours: "High-resolution PNG or JPG, sized for boards, reports, and slides."
+
+  - name: "Video"
+    icon: "video"
+    demo: "The operation in sequence, with captions and synced train sound."
+    yours: "HD MP4, typically 30 to 90 seconds, plus a vertical cut for social."
+
+  - name: "Interactive"
     icon: "switch"
-    demo: "A full yard with tracks, crossovers, and signal gantries."
-    yours: >
-              Your actual layout, switches, and equipment, built from your
-              track plans, CAD drawings, and survey data.
+    demo: "A live 3D scene your client can move around in, like our demo."
+    yours: "Private browser link. Nothing to install."
 
-  - name: "Switching & Crew Training"
+  - name: "Training & Familiarization"
     icon: "training"
-    demo: "Select a train, route it through a switch, and watch it take the crossover."
-    yours: >
-              Switching moves, signal aspects, and route familiarization that crews
-              can practice in a browser, without tying up real equipment.
-
-  - name: "Renders & Video"
-    icon: "console"
-    demo: "Every view in the demo is a live 3D scene, not a fixed animation."
-    yours: >
-              Fly-throughs, before-and-after views, and short clips of your project
-              for public involvement, board presentations, and proposals.
-
-  - name: "Transit & Airports"
-    icon: "airport"
-    demo: "One rail yard, running live in your browser."
-    yours: >
-              The same approach for light rail corridors, transit depots, and airfields:
-              routes, gates, and service vehicle flows.
+    demo: "Routes, switching moves, and signal aspects to walk through."
+    yours: "Browser scene or video for crew orientation."

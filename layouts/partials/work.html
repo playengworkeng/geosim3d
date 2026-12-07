@@ -11,6 +11,7 @@
     <div class="section-title">
       <h2>{{ .title }}</h2>
       {{ with .subtitle }}<p>{{ . }}</p>{{ end }}
+      {{ if and $url .demoLinkText }}<p class="work-demo-link"><a href="{{ $url }}" data-demo-location="work-intro" target="_blank" rel="noopener">{{ .demoLinkText }} &rarr;</a></p>{{ end }}
       {{ with .byline }}<p class="work-byline"><a href="{{ "about/" | relURL }}">{{ . }}</a></p>{{ end }}
     </div>
 
@@ -27,6 +28,7 @@
           {{ end }}
         </div>
         <figcaption>
+          {{ with .tags }}<p class="work-item__tags">{{ range . }}<span>{{ . }}</span>{{ end }}</p>{{ end }}
           <h4>{{ .title }}</h4>
           <p>{{ .description }}</p>
           {{ with .note }}<p class="work-item__note">{{ . }}</p>{{ end }}

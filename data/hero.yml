@@ -2,11 +2,14 @@
 # ==========================================
 # 1. THIS IS YOUR YAML FRONT MATTER (TOP)
 # ==========================================
-title: "<h1>Rail & Airport Operations,<br>Built in Interactive 3D</h1>"
+# Optional small line above the headline (hero.html); unused for now.
+# eyebrow: ""
+title: "<h1>High-Fidelity 3D Rail &amp; Transit Visualizations</h1>"
 enable: true
-subtitle: >
-          Interactive 3D simulations of real-world rail yards, airports, and transit
-          systems, built from site and plan data for operations and training.
+subtitle: "One scene, many operations. Zero data transfer required."
+# Optional third hero line (hero.html); the "describe what you need" sentence
+# now opens the How We Work strip (data/howwork.yml).
+# lead: ""
 heroBGimg: "images/hero/geosim3d_background.png"
 heroVideo: "https://youtube.com"
 herosVideoDesc: "<span>See <strong>Our Live Simulations</strong> in 30 Seconds</span>"
