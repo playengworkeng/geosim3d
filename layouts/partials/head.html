@@ -2,8 +2,8 @@
 
      <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    {{- $tagline := "Interactive 3D Rail and Transit Simulation" -}}
-    {{- $desc := "Interactive 3D simulations of rail yards, transit lines, and airports, built from your own track plans and survey data and running in a web browser." -}}
+    {{- $tagline := "High-Fidelity 3D Rail & Transit Visualizations" -}}
+    {{- $desc := "Take your rail and transit project from concept to funded. Zero data required. High-fidelity 3D stills, video, and interactive scenes of real operations." -}}
     {{- $title := cond .IsHome (printf "GeoSim3D | %s" $tagline) (printf "%s | GeoSim3D" .Title) }}
     <title>{{ $title }}</title>
     <meta name="description" content="{{ $desc }}">
@@ -12,7 +12,8 @@
     <meta property="og:title" content="{{ $title }}">
     <meta property="og:description" content="{{ $desc }}">
     <meta property="og:url" content="{{ .Permalink }}">
-    <meta property="og:image" content="{{ "images/work/rail-ops.jpg" | absURL }}">
+    <meta property="og:image" content="{{ "images/work/shared-corridor-poster.jpg" | absURL }}">
+    <meta name="twitter:card" content="summary_large_image">
     {{ if .Params.noindex }}<meta name="robots" content="noindex, nofollow">{{ end }}
     <!-- Google tag (gtag.js): one loader for GA4 + Google Ads -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-6JF7TEF9HP"></script>
