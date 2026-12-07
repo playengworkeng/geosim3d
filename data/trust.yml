@@ -1,7 +1,7 @@
 # "Why work with us" strip between examples and services (layouts/partials/trust.html).
 enable: true
 title: "Why Work With Us"
-intro: "We know how to deliver, on schedule and on cost."
+intro: "A small, minority-owned business. We know how to deliver, on schedule and on cost."
 points:
   - title: "15+ years in 3D"
     text: "3D graphics, 3D modeling, 3D programming, and UI/UX mockups across technical industries, including consulting and two commercially deployed applications."
