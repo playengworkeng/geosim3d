@@ -3,7 +3,7 @@ title: "Frequently Asked Questions"
 faq:
   - question: "Can you turn something around fast enough for my client?"
     answer: >
-            Usually, yes. With zero data transfer required, there's no waiting on drawings
+            Usually, yes. With zero data required, there's no waiting on drawings
             or data agreements; we start from public map data of the real location the day
             you describe it. Stills are typically ready in days. A video or interactive scene
             of a single yard, station, or corridor section, like our Denver shared corridor
@@ -38,7 +38,7 @@ faq:
             inform the in-depth simulations on your project.
   - question: "Do I need to send you drawings or data?"
     answer: >
-            No. There is zero data transfer required: we model the real location from public map
+            No. Zero data required: we model the real location from public map
             data and imagery, and every visualization asset is sourced or crafted by us, with
             animations built per customer project. If you want us to match a specific design,
             your track plans or design files help, and they stay private.

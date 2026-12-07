@@ -6,7 +6,7 @@
 # eyebrow: ""
 title: "<h1>High-Fidelity 3D Rail &amp; Transit Visualizations</h1>"
 enable: true
-subtitle: "One scene, many operations. Zero data transfer required."
+subtitle: "One scene, many operations. Zero data required."
 # Optional third hero line (hero.html); the "describe what you need" sentence
 # now opens the How We Work strip (data/howwork.yml).
 # lead: ""
